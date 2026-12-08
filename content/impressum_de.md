@@ -2,20 +2,19 @@
 
 Angaben gemäß § 5 TMG
 
-Calvary Chapel Freiburg e.V.
+Calvary Chapel Deutschland e.V.
+Löwenstraße 3-7
+79098 Freiburg im Breisgau
 
-## Vertreten durch: 
+## Vertreten durch den Vorstand gemäß § 26 BGB:
 Alexander Röhm
+buero@calvarychapel.de
+Auch verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
 
-Registereintrag: 
-Eintragung im Vereinsregister.
+
+# Vereinsregister: 
 Registergericht: Freiburg
-Registernummer: VR 2909
-
-## Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:
-Alexander Röhm
-Simone-de-Beauvoir Weg 8
-79111 Freiburg
+Registernummer: VR 704727
 
 ## Haftungsausschluss: 
 

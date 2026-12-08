@@ -1,34 +1,33 @@
 
 
-Angaben gemäß § 5 TMG
+Information pursuant to Section 5 of the German Telemedia Act (TMG)
 
-Calvary Chapel Freiburg e.V.
+Calvary Chapel Deutschland e.V.
+Löwenstraße 3-7
+79098 Freiburg im Breisgau
 
-## Vertreten durch: 
+## Represented by the board pursuant to Section 26 of the German Civil Code (BGB):
 Alexander Röhm
+buero@calvarychapel.de
+Also responsible for the content pursuant to Section 55(2) of the German Interstate Broadcasting Treaty (RStV)
 
-Registereintrag: 
-Eintragung im Vereinsregister.
-Registergericht: Freiburg
-Registernummer: VR 2909
 
-## Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:
-Alexander Röhm
-Simone-de-Beauvoir Weg 8
-79111 Freiburg
+# Association register:
+Register court: Freiburg
+Registration number: VR 704727
 
-## Haftungsausschluss: 
+## Disclaimer:
 
-### Haftung für Inhalte
+### Liability for content
 
-Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+The content of our pages has been created with the utmost care. However, we cannot guarantee that the content is accurate, complete, or current. As a service provider, we are responsible for our own content on these pages in accordance with Section 7(1) of the TMG and generally applicable law. Under Sections 8 to 10 of the TMG, however, we as a service provider are not obliged to monitor transmitted or stored third-party information or to investigate circumstances that indicate unlawful activity. Obligations to remove or block the use of information under generally applicable law remain unaffected. Liability in this respect is possible only from the time we become aware of a specific infringement. When we become aware of corresponding infringements, we will remove this content immediately.
 
-### Haftung für Links
+### Liability for links
 
-Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+Our website contains links to external third-party websites over whose content we have no influence. Therefore, we cannot accept responsibility or liability for this third-party content. The respective provider or operator of the linked pages is always responsible for their content. The linked pages were checked for possible legal violations at the time the links were created. Unlawful content was not identifiable at that time. Permanent monitoring of the content of the linked pages is not reasonable without concrete evidence of a legal violation. When we become aware of legal violations, we will remove such links immediately.
 
-### Urheberrecht
+### Copyright
 
-Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+The content and works on these pages created by the website operators are subject to German copyright law. Reproduction, editing, distribution, and any other form of use outside the limits of copyright law require the written consent of the respective author or creator. Downloads and copies of this site are permitted only for private, non-commercial use. Where content on this site was not created by the operator, the copyrights of third parties are respected. In particular, third-party content is identified as such. If you nevertheless become aware of a copyright infringement, please notify us accordingly. When we become aware of legal violations, we will remove such content immediately.
 
-Website Impressum erstellt durch impressum-generator.de von der Kanzlei Hasselbach
+Website legal notice created by impressum-generator.de, Hasselbach Law Firm
